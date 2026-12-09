@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Tejaswini Tata 👋
 
 MCA student (2025–2027) at Narayana Engineering College, Nellore, passionate about **AI, Data Science and Machine Learning**. I enjoy building end-to-end projects, from data and models to working apps people can actually try.
